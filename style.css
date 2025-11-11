@@ -18,8 +18,8 @@ html, body {
 }
 
 body {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 header {
@@ -343,7 +343,6 @@ nav {
 .card-image img {
   width: 100%;
   height: 100%;
-  transition: none;
 }
 
 @media (min-width: 577px) {
